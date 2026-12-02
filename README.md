@@ -15,7 +15,7 @@ tinyINKLING busca exprimir la 3050 con una **caché de expertos en VRAM**: guard
 
 Ver [`PLAN.md`](PLAN.md). En corto:
 
-1. **M0 · línea base:** llama.cpp + GGUF IQ4_NL en la Victus. Medir tok/s.
+1. **M0 · línea base:** llama.cpp ≥ v1.1.0 + `Inkling-2-Mini-Hermes-AD-IQ2_M.gguf` (9.09 GB, con la LoRA de Hermes) en la Victus, `--cpu-moe --no-op-offload`, con IQ4_NL de control. Medir tok/s.
 2. **Kaggle · medición:** mapa de expertos en español ([`kaggle/`](kaggle/)), calibración imatrix, 2 vs 3 pasadas del lazo.
 3. **Servidor local:** OpenAI-compatible en 127.0.0.1, detrás del túnel, con un recibo SHA-256 por respuesta.
 4. **Runtime tinyINKLING:** solo si le gana con números a la línea base.
