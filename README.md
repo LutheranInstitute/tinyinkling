@@ -1,5 +1,9 @@
 # tinyINKLING
 
+![tinyINKLING · Mission: #hermesLoRA](docs/cover.png)
+
+**Mission: #hermesLoRA** · Hermes con LoRA de código, local en 127.0.0.1.
+
 **Inkling-2-Mini en una laptop RTX de 6 GB.** Un experimento del laboratorio del Instituto Luterano Latinoamericano · #opensourceware.
 
 > Estado: **experimento, nada medido todavía.** Todo número aquí es estimado hasta que corra en la Victus (RTX 3050 6 GB Laptop, i5-13420H, 32 GB RAM).
